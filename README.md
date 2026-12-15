@@ -1,5 +1,7 @@
 # Prumo — controle financeiro pessoal
 
+[![CI](https://github.com/Igorpy16/Prumo/actions/workflows/ci.yml/badge.svg)](https://github.com/Igorpy16/Prumo/actions/workflows/ci.yml) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
+
 **[▶ Ver demo](https://prumo-demo.onrender.com)** — somente leitura, com dados fictícios. No plano gratuito, a primeira visita pode levar até ~1 min enquanto o servidor acorda.
 
 Veja para onde vai o seu dinheiro: receitas, despesas, metas por categoria, importação/exportação de CSV e indicadores do mercado (Selic, CDI, IPCA, dólar) vindos do Banco Central.
@@ -69,4 +71,8 @@ python -m pytest
 - **Dados de mercado:** [Banco Central do Brasil — Dados Abertos (SGS)](https://dadosabertos.bcb.gov.br), licença [Open Data Commons Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Este projeto não é afiliado nem endossado pelo Banco Central do Brasil.
 - **Fontes:** [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) e [Figtree](https://github.com/erikdkennedy/figtree), licença SIL OFL 1.1, distribuídas via [Fontsource](https://fontsource.org). As licenças estão em `web/assets/fonts/`.
 - **Tecnologias:** [FastAPI](https://fastapi.tiangolo.com), [Starlette](https://www.starlette.io), [Uvicorn](https://www.uvicorn.org), [Pydantic](https://docs.pydantic.dev), [SQLite](https://sqlite.org), [Docker](https://www.docker.com), [Caddy](https://caddyserver.com).
-- **Autoria:** [Seu Nome](https://github.com/SEU-USUARIO). Construído com apoio do Claude (Anthropic).
+- **Autoria:** [Igor.py](https://github.com/Igorpy16). Construído com apoio do Claude (Anthropic).
+
+## Licença
+
+Código sob a licença [MIT](LICENSE).
