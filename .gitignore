@@ -8,3 +8,9 @@ __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
